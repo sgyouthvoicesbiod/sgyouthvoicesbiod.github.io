@@ -2,7 +2,7 @@
 title: Jayden Kang
 collection: people
 role: Head of Outreach
-order: 3
+order: 4
 date: 27/06/2026
 coverimg: https://live.staticflickr.com/65535/55360177141_8e537545f7_b.jpg
 layout: person

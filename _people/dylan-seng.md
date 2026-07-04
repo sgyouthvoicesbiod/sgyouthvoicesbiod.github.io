@@ -2,7 +2,7 @@
 title: Dylan Seng
 collection: people
 role: Core Policy Member
-order: 5
+order: 6
 date: 27/06/2026
 coverimg: https://live.staticflickr.com/65535/55360250326_a475f67bdb_b.jpg
 layout: person

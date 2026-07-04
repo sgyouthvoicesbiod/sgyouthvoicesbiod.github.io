@@ -2,7 +2,7 @@
 title: Ryan Ng Chia Teck
 collection: people
 role: Core Policy Member
-order: 4
+order: 5
 date: 27/06/2026
 coverimg: https://live.staticflickr.com/65535/55360665295_7570e4e2c9_b.jpg
 layout: person
