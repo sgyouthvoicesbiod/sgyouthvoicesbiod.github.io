@@ -2,6 +2,7 @@
 layout: post
 title: Our 2025 Year-end Gathering
 categories: SYVB
+author: Jayden Kang
 image: https://live.staticflickr.com/65535/55112095365_1db562f660_b.jpg
 ---
 

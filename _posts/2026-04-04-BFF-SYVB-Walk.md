@@ -2,6 +2,7 @@
 layout: post
 title: Our Guided Walk for the Biodiversity Friends' Forum 2026
 categories: Guided Walks
+author: Jayden Kang
 image: https://live.staticflickr.com/65535/55187500132_fefe23d15b_b.jpg
 ---
 
